@@ -1,21 +1,13 @@
-import static java.lang.Integer.parseInt;
-import static java.lang.Math.pow;
-
 public class Main {
-
-    public static double power(String xStr, String yStr) {
-        int x = parseInt(xStr);
-        int y = parseInt(yStr);
-        return pow(x, y);
-    }
-
     public static void main(String[] args) {
-        if (args.length < 2) {
-            System.out.println("Укажите два числа X и Y в параметрах командной строки.");
-            return;
-        }
+        Point p1 = new Point(10, 20);
+        Point p2 = new Point(10, 20);
+        Point p3 = p1.clone(); // Клонирование
 
-        double result = power(args[0], args[1]);
-        System.out.println("Результат: " + result);
+        System.out.println(p1 == p2);
+        System.out.println(p1.equals(p2));
+
+        System.out.println(p1 == p3);
+        System.out.println(p1.equals(p3));
     }
 }
